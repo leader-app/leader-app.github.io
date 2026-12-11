@@ -145,7 +145,7 @@ body{margin:0}
 </style></head><body><div class="bar"><div class="wrap"><a class="logo" href="home.html"><img src="https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/favicon.png" alt=""/><span class="navtitle">Leader</span></a><nav><a href="home.html">Home</a><a href="features.html">Features</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav></div></div><div class="pagehead" style="--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_capital.webp)"><h1 class="gold" data-text="Download">Download</h1><p>Get the game on your Android phone.</p></div>
 <div class="wrap"><div class="paper dl">
 <h2>Download Leader for Android</h2>
-<p>Free, with no ads, no account and no tracking.</p>
+<p>Free, with no account and no personal data collected. Optional ads only when you choose to watch one.</p>
 
     <p>
         <a
@@ -177,6 +177,7 @@ body{margin:0}
 <p>Each release also has a <code>.sha256</code> file. Compare it with the downloaded APK's checksum on the <a href="https://github.com/leader-app/leader-app.github.io/releases">releases page</a>, where older versions are kept too.</p>
 </div></div><footer><div class="made"><video src="https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/video/blacktree.mp4" muted loop controls preload="none" playsinline></video></div><div class="links"><a href="home.html">Home</a><a href="features.html">Features</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div>Leader &middot; The Political Journey &middot; A work of fiction by Blacktree Soft. All parties, people and symbols are invented.<br>For players aged 18 and over.</footer><script>(function(){
 var path=location.pathname.replace(/\/index\.html$/,'/');
+document.querySelectorAll('.lp').forEach(function(b){if(b.getAttribute('data-path')===path){b.style.display='block'}});
 document.querySelectorAll('.bar nav a').forEach(function(a){if(a.pathname===path){a.classList.add('on')}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv,.stats').forEach(function(n){io.observe(n)});

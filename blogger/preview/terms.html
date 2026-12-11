@@ -170,7 +170,7 @@ body{margin:0}
 <p>The Game, including its code, artwork, characters, text, questions, sounds and music, belongs to Blacktree Soft or its licensors and is protected by copyright and other laws. Third-party components, such as Google ML Kit (used for translation and face detection), remain under their own licences (see the credits in the Game). You get no ownership rights, only the licence in section 2.</p>
 
 <h2>6. Your data and privacy</h2>
-<p>The Game collects no personal data, has no account, no server, no analytics and no ads, and uses the internet only to download a language pack when you choose a language other than English. Your progress stays on your device. If you choose a photo for your cartoon, it is analysed on the phone only and is not saved or uploaded. Details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+<p>The Game collects no personal data and has no account or server of its own. It shows optional rewarded video ads through Google AdMob, only when you choose to watch one, and uses the internet to load those ads and to download a language pack when you choose a language other than English. Your progress stays on your device. If you choose a photo for your cartoon, it is analysed on the phone only and is not saved or uploaded. Details are in our <a href="privacy.html">Privacy Policy</a>.</p>
 
 <h2>7. Price, purchases and updates</h2>
 <p>Any price shown on Google Play, and any refund, is handled by Google Play under its own terms and policies. We may release updates to fix problems, improve the Game or keep it working on newer devices. We may change, suspend or stop the Game or any feature at any time, but we will try to avoid doing so without good reason.</p>
@@ -198,6 +198,7 @@ body{margin:0}
 <p>Developer: Blacktree Soft. For any question about these terms write to <a href="mailto:blacktreesoft@protonmail.com">blacktreesoft@protonmail.com</a>.</p>
 </div></div><footer><div class="made"><video src="https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/video/blacktree.mp4" muted loop controls preload="none" playsinline></video></div><div class="links"><a href="home.html">Home</a><a href="features.html">Features</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div>Leader &middot; The Political Journey &middot; A work of fiction by Blacktree Soft. All parties, people and symbols are invented.<br>For players aged 18 and over.</footer><script>(function(){
 var path=location.pathname.replace(/\/index\.html$/,'/');
+document.querySelectorAll('.lp').forEach(function(b){if(b.getAttribute('data-path')===path){b.style.display='block'}});
 document.querySelectorAll('.bar nav a').forEach(function(a){if(a.pathname===path){a.classList.add('on')}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv,.stats').forEach(function(n){io.observe(n)});

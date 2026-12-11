@@ -103,6 +103,7 @@ def footer_html() -> str:
 
 COMMON_JS = r"""(function(){
 var path=location.pathname.replace(/\/index\.html$/,'/');
+document.querySelectorAll('.lp').forEach(function(b){if(b.getAttribute('data-path')===path){b.style.display='block'}});
 document.querySelectorAll('.bar nav a').forEach(function(a){if(a.pathname===path){a.classList.add('on')}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv,.stats').forEach(function(n){io.observe(n)});
@@ -133,6 +134,11 @@ def build(site: Path, out: Path, base: str):
     home = to_xml(rewrite_urls(body_of(index), base))
     nav = to_xml(nav_html().replace("{BASE}", base))
     foot = to_xml(footer_html().replace("{BASE}", base))
+    # every page is emitted once, hidden; a small script shows the one whose address matches (Blogger's address tests are unreliable here)
+    branches = ""
+    for name in PAGES:
+        slug = PAGES[name][1]
+        branches += f"<div class='lp' data-path='/p/{slug}' style='display:none'>" + to_xml(rewrite_urls(body_of((site / name).read_text()), base)) + "</div>\n"
     plain_pages = {}
     for name in PAGES:
         plain_pages[name] = rewrite_urls(body_of((site / name).read_text()), base)
@@ -157,6 +163,12 @@ def build(site: Path, out: Path, base: str):
 </head>
 <body>
 {nav}
+<!-- The site pages are built into the theme and chosen by address, so they do not depend on a Blogger widget being created. -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+{home}
+<b:else/>
+{branches}
+</b:if>
 <b:section class='main' id='main' maxwidgets='1' showaddelement='yes'>
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
 <b:widget-settings>
@@ -181,11 +193,7 @@ def build(site: Path, out: Path, base: str):
 <b:widget-setting name='showReactions'>false</b:widget-setting>
 </b:widget-settings>
 <b:includable id='main' var='top'>
-<b:if cond='data:blog.pageType == &quot;static_page&quot;'>
-<b:loop values='data:posts' var='post'><data:post.body/></b:loop>
-<b:elseif cond='data:blog.url == data:blog.homepageUrl'/>
-{home}
-<b:else/>
+<b:if cond='data:blog.url != data:blog.homepageUrl and data:blog.pageType != &quot;static_page&quot;'>
 <div class='wrap'><div class='paper'>
 <b:loop values='data:posts' var='post'>
 <h2><a expr:href='data:post.url'><data:post.title/></a></h2>

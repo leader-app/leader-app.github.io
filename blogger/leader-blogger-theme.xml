@@ -162,40 +162,15 @@ body{margin:0}
 </head>
 <body>
 <div class='bar'><div class='wrap'><a class='logo' href='/'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/favicon.png' alt=''/><span class='navtitle'>Leader</span></a><nav><a href='/'>Home</a><a href='/p/features.html'>Features</a><a href='/p/download.html'>Download</a><a href='/p/privacy.html'>Privacy</a><a href='/p/terms.html'>Terms</a><a href='/p/contact.html'>Contact</a></nav></div></div>
-<b:section class='main' id='main' maxwidgets='1' showaddelement='yes'>
-<b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
-<b:widget-settings>
-<b:widget-setting name='showDateHeader'>false</b:widget-setting>
-<b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
-<b:widget-setting name='showShareButtons'>false</b:widget-setting>
-<b:widget-setting name='showCommentLink'>false</b:widget-setting>
-<b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
-<b:widget-setting name='showAuthor'>false</b:widget-setting>
-<b:widget-setting name='style.linkcolor'>#ffcb2e</b:widget-setting>
-<b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
-<b:widget-setting name='style.bgcolor'>#140f2e</b:widget-setting>
-<b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
-<b:widget-setting name='style.layout'>1x1</b:widget-setting>
-<b:widget-setting name='showLabels'>false</b:widget-setting>
-<b:widget-setting name='showLocation'>false</b:widget-setting>
-<b:widget-setting name='showTimestamp'>false</b:widget-setting>
-<b:widget-setting name='postsPerAd'>1</b:widget-setting>
-<b:widget-setting name='showBacklinks'>false</b:widget-setting>
-<b:widget-setting name='style.bordercolor'>#140f2e</b:widget-setting>
-<b:widget-setting name='showInlineAds'>false</b:widget-setting>
-<b:widget-setting name='showReactions'>false</b:widget-setting>
-</b:widget-settings>
-<b:includable id='main' var='top'>
-<b:if cond='data:blog.pageType == &quot;static_page&quot;'>
-<b:loop values='data:posts' var='post'><data:post.body/></b:loop>
-<b:elseif cond='data:blog.url == data:blog.homepageUrl'/>
+<!-- The site pages are built into the theme and chosen by address, so they do not depend on a Blogger widget being created. -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
 <header class='hero'><div class='bg'></div>
 <div class='heroChars'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/player_female_formal_cheer.webp' alt=''/><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/player_male_kurta_cheer.webp' alt=''/></div>
 <div class='wrap'><div>
 <span class='tag'>Android · Free · 8 languages</span>
 <div class='heroTitle'><h1 class='logo3d' data-text='LEADER'>LEADER</h1><br/><div class='ribbon'><i>★</i>The Political Journey<i>★</i></div></div><p class='lead' style='margin-top:22px'>Rise from a college student to the nation's leader.</p>
 <div class='cta'><a class='btn' href='/p/download.html'>⬇ Get Leader free</a><a class='btn ghost' href='#trailer'>▶ Watch the trailer</a><a class='btn ghost' href='/p/features.html'>See the features</a></div>
-<div class='badges'><span>8 languages</span><span>No ads</span><span>No account</span><span>No tracking</span><span>Works offline</span></div>
+<div class='badges'><span>8 languages</span><span>Optional ads</span><span>No account</span><span>No personal data</span><span>Works offline</span></div>
 </div>
 <div class='phone'><video src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/video/title.mp4' autoplay='autoplay' muted='muted' loop='loop' playsinline='playsinline' poster='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/icon.png'></video></div>
 </div></header>
@@ -238,6 +213,177 @@ body{margin:0}
 <section><div class='wrap'><div class='band rv'><h2 class='gold' data-text='Ready to lead?'>Ready to lead?</h2><p style='font-weight:800;margin:0 0 22px'>Free for Android 7.0 and newer.</p><a class='btn' href='/p/download.html'>⬇ Download Leader</a></div></div></section>
 <div class='wrap'><p class='note' style='color:#2a1d12;font-weight:700'>Leader is a work of fiction. All parties, people, symbols and events are invented and do not represent any real party, person or official symbol. For players aged 18 and over.</p></div>
 <b:else/>
+<div class='lp' data-path='/p/features.html' style='display:none'><div class='pagehead' style='--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_village_2.webp)'><h1 class='gold' data-text='Game features'>Game features</h1><p>Everything you can do in one political lifetime.</p></div>
+<section><div class='wrap'><img class='banner' src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/feature.webp' width='1024' height='500' alt='Leader: The Political Journey. From student to Prime Minister.'/>
+<div class='facts'><span><b>31</b> states / UTs</span><span><b>4,115</b> seats</span><span><b>543</b> MP seats</span><span><b>8</b> languages</span></div></div></section>
+<section style='padding-top:8px'><div class='wrap'>
+<div class='feat rv'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/01_your_journey.webp' width='640' height='1138' loading='lazy' alt='Your journey screen with the career ladder and a 3D map of India'/></figure><div class='txt'><span class='kick'>Your journey</span><h3>From student to Prime Minister</h3><p>Live one political lifetime, from 18 to 90. The journey screen shows your career ladder, your next milestone and election, your winning streak and what people remember about you.</p><ul><li>Student, youth leader, corporator, MLA, minister, Chief Minister, MP and Prime Minister</li><li>A 3D map of India shows where you stand</li><li>Losing is a chapter, not a game over: there is no game over before 90</li></ul></div></div>
+<div class='feat rv rev'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/02_campaign.webp' width='640' height='1138' loading='lazy' alt='The campaign planning screen with budgets and a forecast'/></figure><div class='txt'><span class='kick'>Campaign</span><h3>Plan your campaign</h3><p>Set your spending on each campaign channel, pick up to three campaign actions such as a debate or an issue focus, and read the forecast before you commit.</p><ul><li>A recommended range for every budget, and your strongest rival's spending</li><li>Honest odds: even a strong favourite can lose</li><li>Change your path until you confirm the election</li></ul></div></div>
+<div class='feat rv'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/03_campaign_trail.webp' width='640' height='1138' loading='lazy' alt='The illustrated campaign trail with a jeep and a crowd'/></figure><div class='txt'><span class='kick'>Campaign trail</span><h3>Hit the campaign trail</h3><p>Ride the illustrated campaign trail through streets, markets and villages. Pause, skip ahead or head home whenever you like.</p><ul><li>Hand-illustrated scenes for college, village, city and capital</li><li>Music and sound that change with the stage of your journey</li></ul></div></div>
+<div class='feat rv rev'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/04_vote_counting.webp' width='640' height='1138' loading='lazy' alt='Live vote counting for an assembly election'/></figure><div class='txt'><span class='kick'>Vote counting</span><h3>Every round. Every vote.</h3><p>Watch the count live, round by round. See your constituency, every candidate's votes and share, and whether you lead or trail as each round lands.</p><ul><li>The statewide tally of declared seats runs underneath</li><li>Timed counting that builds the tension</li></ul></div></div>
+<div class='feat rv'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/05_election_results.webp' width='640' height='1138' loading='lazy' alt='The election result screen showing a win'/></figure><div class='txt'><span class='kick'>Election results</span><h3>Win your seat</h3><p>Win your seat and see who forms the government: the largest party, and the coalition that reaches the majority. Share your result with friends.</p><ul><li>Seat counts for you and for everyone else</li><li>Largest party and coalition shown at a glance</li></ul></div></div>
+<div class='feat rv rev'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/06_election_results.webp' width='640' height='1138' loading='lazy' alt='Results for every party with a seat map of India'/></figure><div class='txt'><span class='kick'>Election results</span><h3>543 seats. Every result.</h3><p>Full results for the whole house: every party's seats, with gains and losses, and a seat map of India you can zoom and tap.</p><ul><li>31 states and UTs, 4,115 assembly seats and 543 MP seats</li><li>Pinch to zoom, then tap a constituency for its name and winner</li></ul></div></div>
+<div class='feat rv'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/07_news.webp' width='640' height='1138' loading='lazy' alt='A breaking news bulletin about an alliance forming a government'/></figure><div class='txt'><span class='kick'>News</span><h3>Breaking news. Your name.</h3><p>Big moments, like a new alliance forming a government, run as a live breaking-news bulletin, and your name is in the headline.</p></div></div>
+<div class='feat rv rev'><figure class='pshot'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/promo/08_alliance_talks.webp' width='640' height='1138' loading='lazy' alt='Alliance talks with partner demands and ministries'/></figure><div class='txt'><span class='kick'>Alliance talks</span><h3>Be the power maker</h3><p>No clear majority? Lead the talks. Partners ask for the Chief Minister post, the deputy post, the speaker's chair and ministries. Offer terms to each partner and see how far you can get.</p><ul><li>Partners ease their demands a little every round</li><li>Watch the majority line and the cabinet size as you bargain</li></ul></div></div>
+</div></section>
+<section style='padding-top:0'><div class='wrap'><h2 class='sec gold rv' data-text='And much more'>And much more</h2><p class='sub rv'>Everything else you can do in one political lifetime.</p><div class='grid'><div class='card rv'><div class='ico'>🧑</div><h3>Create your leader</h3><p>Choose a name, hometown, college and background. Optionally make a cartoon of yourself from a photo, analysed on your phone only.</p></div><div class='card rv'><div class='ico'>🗣</div><h3>Answer the people</h3><p>Groups stop you with questions. Pick one answer and watch the crowd react. Choices shift your trust, popularity, influence and integrity.</p></div><div class='card rv'><div class='ico'>💼</div><h3>Your office</h3><p>Money matters, donations, party offers and alliance talks. Funds, risk and reputation move with every decision.</p></div><div class='card rv'><div class='ico'>🤝</div><h3>Parties and alliances</h3><p>Join a party or found your own, grow it state by state, switch sides, form governments and weather collapses.</p></div><div class='card rv'><div class='ico'>📈</div><h3>Climb the ladder</h3><p>Student leader, corporator, MLA, minister, Chief Minister, MP and Prime Minister. Invitations come with real stakes.</p></div><div class='card rv'><div class='ico'>👪</div><h3>Family and legacy</h3><p>Name an heir, browse your family tree and election history, and play on through the generations.</p></div><div class='card rv'><div class='ico'>🌐</div><h3>Play in 8 languages</h3><p>Telugu, Hindi, Tamil, Kannada, Marathi, Gujarati, Bengali and Urdu. Translated on your phone with Google ML Kit after a one-time language pack download (about 30 MB) when you choose a language. Then it works offline.</p></div><div class='card rv'><div class='ico'>🏆</div><h3>Life report and Hall of Fame</h3><p>Play to 90 or retire early and get a Life Report of your career. Your Hall of Fame record survives even if you delete a save.</p></div><div class='card rv'><div class='ico'>🎶</div><h3>Music and reactions</h3><p>Background music for each stage of the journey, celebration and defeat stings, vibration cues, and a mute button always at hand.</p></div><div class='card rv'><div class='ico'>🔒</div><h3>Your data stays yours</h3><p>No account and no analytics. Your game stays on your phone. The only network use is the optional rewarded ads (Google AdMob) and the one-time language pack download, and only if you pick a language.</p></div><div class='card rv'><div class='ico'>💾</div><h3>Save slots</h3><p>Keep several lives at once and pick up any of them later.</p></div><div class='card rv'><div class='ico'>🎨</div><h3>Themes and settings</h3><p>Light and dark themes, sound and vibration switches, volume control, a 3D map look you can turn off, and a tour you can replay.</p></div></div></div></section>
+<section style='padding-top:0'><div class='wrap'><div class='band rv'><h2 class='gold' data-text='Ready to lead?'>Ready to lead?</h2><p style='font-weight:800;margin:0 0 22px'>Free for Android 7.0 and newer.</p><a class='btn' href='/p/download.html'>⬇ Download Leader</a></div></div></section></div>
+<div class='lp' data-path='/p/download.html' style='display:none'><div class='pagehead' style='--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_capital.webp)'><h1 class='gold' data-text='Download'>Download</h1><p>Get the game on your Android phone.</p></div>
+<div class='wrap'><div class='paper dl'>
+<h2>Download Leader for Android</h2>
+<p>Free, with no account and no personal data collected. Optional ads only when you choose to watch one.</p>
+
+    <p>
+        <a id='dl2' class='btn' href='https://play.google.com/store/apps/details?id=com.leader.app&amp;pcampaignid=web_share' target='_blank' rel='noopener noreferrer'>
+            <img src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' alt='Get it on Google Play' style='height: 65px; width: auto; vertical-align: middle;'/>
+        </a>
+    </p>
+
+
+
+<p id='meta'><b>Always the newest release.</b></p>
+<h2>How to install</h2>
+<ol class='steps'>
+<li>On your Android phone (Android 7.0 or newer), tap the <b>Google Play</b> badge above.</li>
+<li>Tap <b>Install</b>, then open <b>Leader</b> and start your journey.</li>
+<li>Want it in your language? Open <b>Settings</b> and pick Telugu, Hindi, Tamil, Kannada, Marathi, Gujarati, Bengali or Urdu. The one-time language pack (about 30 MB) downloads when you choose it.</li>
+</ol>
+<p class='note'>Your saved games stay on your phone. Google Play keeps the game up to date for you.</p>
+<h2>Check the file (optional)</h2>
+<p>Each release also has a <code>.sha256</code> file. Compare it with the downloaded APK's checksum on the <a href='https://github.com/leader-app/leader-app.github.io/releases'>releases page</a>, where older versions are kept too.</p>
+</div></div></div>
+<div class='lp' data-path='/p/privacy.html' style='display:none'><div class='pagehead' style='--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_college.webp)'><h1 class='gold' data-text='Privacy Policy'>Privacy Policy</h1><p>No personal data collected. Optional ads, only when you choose to watch one.</p></div>
+<div class='wrap'><div class='paper'>
+<h1>Privacy Policy: Leader: The Political Journey</h1>
+<p>Last updated: 11 December 2026. Developer: Blacktree Soft.</p>
+<h2>Summary</h2>
+<p>The game collects no personal data and has no account or server of its own. Your game stays on your phone. The game shows optional rewarded video ads, only when you tap Play ad on the Rewards screen, using Google AdMob, which may use your device's advertising ID (see Rewarded ads below). The game also uses the internet to download a language pack once if you choose a language other than English. Everything else works offline.</p>
+<h2>What stays on your device</h2>
+<p>Your game progress, saves, character, settings and the small cartoon-avatar choices stay on this device only. Uninstalling the game deletes them.</p>
+<h2>Photo for your cartoon (optional)</h2>
+<p>If you choose a photo to make your cartoon, you pick it with the Android photo picker (the game never gets access to your gallery). It is analysed on the phone only, using Google ML Kit's on-device face detection, to choose a skin tone, hair, beard, nose and mouth. The photo is not saved, uploaded or shared.</p>
+<h2>What we never collect</h2>
+<ul><li>Name, e-mail, phone number or contacts</li><li>Location, microphone or files</li><li>Anything about how you play, other than what Google AdMob collects when an ad is shown (see Rewarded ads)</li></ul>
+<h2>Languages (optional)</h2>
+<p>You can play in English, or choose Telugu, Hindi, Tamil, Kannada, Marathi, Gujarati, Bengali or Urdu in Settings. Only when you choose a language does the game download that language's translation pack (about 30 MB, once). The pack is downloaded from Google's servers by Google ML Kit under Google's own terms, so Google may see technical information such as your IP address, as with any download. The game shows the download progress, and you can cancel it.</p>
+<p>After that, the game's text is translated on your phone and is not sent anywhere. Translations are saved on your phone to make the game faster. Nothing you type or do in the game is uploaded. Translations are made by machine and can be imperfect.</p>
+<h2>Diagnostics (optional, off by default)</h2>
+<p>If you switch Diagnostics on in Settings, the game keeps crash reports and a few counters (lives started, lives finished and endings reached) in its private storage on your phone. Nothing is sent anywhere by the game. You can read them, clear them, or choose to share them with the developer through your phone's share sheet. They hold no name, location, device identifier or free text.</p>
+<h2>Sharing (optional)</h2>
+<p>If you tap Share on a result, the game makes a picture of the result in its private cache and opens your phone's share sheet. The picture goes only to the app you choose.</p>
+<h2>Rewarded ads (optional)</h2>
+<p>On the Rewards screen you can watch a short video ad to earn in-game money, skill points or lower Heat. Ads are optional and are never shown unless you tap Play ad. They are provided by Google AdMob. When an ad is requested or shown, Google may collect your device's advertising ID, IP address and technical device information, and may use them to choose and measure ads, under Google's own terms and privacy policy. In the European Economic Area, the UK and other regions where the law requires it, the game asks for your choice first, using Google's consent form, and you can change your choice later in Settings. You can also reset or limit your advertising ID in your phone's settings. The game keeps only the times of your last ads on your phone, to apply the limit of 5 ads per reward every 12 hours.</p>
+<h2>Permissions</h2>
+<p>Vibrate (for short haptic feedback, which you can turn off in Settings), and Internet and network state (used to download a language pack when you choose a language, to load rewarded ads, and to tell whether you are online).</p>
+<h2>Fiction and resemblance to the real world</h2>
+<p>LEADER is a work of fiction and a political simulation made for entertainment. It is inspired by the general atmosphere of real-world elections, but it is not a news, polling, forecasting or advocacy product. Everything in it is invented, even where it feels close to real life.</p>
+<ul>
+<li><strong>Party names:</strong> All political parties, alliances and fronts are fictional. Any similarity to the name of a real party, past or present, is coincidental.</li>
+<li><strong>Symbols, flags and logos:</strong> All party symbols, flags, colours and logos are original artwork made for the game. They are not copies of, and are not endorsed by, any real party, organisation or official election symbol.</li>
+<li><strong>Persons and characters:</strong> All leaders, candidates, rivals, allies, advisers, voters and heirs are made-up characters. Names, faces, cartoon avatars, backgrounds and personalities do not depict any real living or dead person. Any resemblance to a real person is purely coincidental.</li>
+<li><strong>Maps, regions and constituencies:</strong> The maps, states, districts, constituencies, cities and towns are fictional or loosely stylised. Their shapes, boundaries, populations, voter mix and results are invented for gameplay and do not describe any real place or any real electoral roll.</li>
+<li><strong>Locations and venues:</strong> Rallies, offices, meeting places and other settings are imaginary and are not tied to real addresses or real events.</li>
+<li><strong>Questions, quizzes and choices:</strong> Every question, dilemma, option and consequence is written for the game. The outcomes are made up and are not opinions, advice or predictions about real parties, policies or elections.</li>
+<li><strong>Actions and events:</strong> Campaigns, speeches, deals, scandals, alliances, court cases, results and other events happen only inside the game. They are not reports of, or claims about, anything that happened in real life.</li>
+<li><strong>Numbers and results:</strong> Votes, seats, funds, ratings and opinion polls are generated by the game and are not real data.</li>
+</ul>
+<p>The game does not promote, attack or take sides with any real political party, leader, community, religion, region or ideology. If you think something in the game resembles a real person or party too closely, please write to us at the address below and we will review it.</p>
+<h2>Age</h2>
+<p>The game is intended for people aged 18 and over because of its election and political themes. It is not directed at children.</p>
+<h2>Your rights and contact</h2>
+<p>Because no data is collected, there is nothing for us to access, correct or delete. For any question write to <a href='mailto:blacktreesoft@protonmail.com'>blacktreesoft@protonmail.com</a>.</p>
+<h2>Changes</h2>
+<p>If what the game collects or shares changes, this policy and its date will change and you will be asked again.</p>
+<p>See also our <a href='/p/terms.html'>Terms of Service</a>.</p>
+</div></div></div>
+<div class='lp' data-path='/p/terms.html' style='display:none'><div class='pagehead' style='--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_college.webp)'><h1 class='gold' data-text='Terms of Service'>Terms of Service</h1><p>The rules for playing Leader: The Political Journey.</p></div>
+<div class='wrap'><div class='paper'>
+<h1>Terms of Service: Leader: The Political Journey</h1>
+<p>Last updated: 10 December 2026. Developer: Blacktree Soft ("we", "us").</p>
+<p>These terms apply to the Android game "Leader: The Political Journey" (the "Game"). By installing or playing the Game you agree to them. If you do not agree, please do not install or use the Game.</p>
+
+<h2>1. Who may play</h2>
+<p>The Game is intended for people aged 18 and over because of its election and political themes. It is not directed at children. If the law where you live sets a higher age for entering into these terms, you must meet that age.</p>
+
+<h2>2. Licence to use the Game</h2>
+<p>We give you a personal, non-exclusive, non-transferable, revocable licence to install and play the Game on devices you own or control, for your own non-commercial entertainment, in line with these terms and the Google Play Terms of Service.</p>
+
+<h2>3. What you may not do</h2>
+<ul>
+<li>Copy, modify, sell, rent, sub-license or redistribute the Game or its content</li>
+<li>Reverse engineer, decompile or extract the source code, artwork, music or data, except where the law allows it despite this term</li>
+<li>Remove or alter any copyright, trademark or ownership notice</li>
+<li>Use the Game, its screenshots or its characters to spread misinformation, impersonate a real person or party, or present the Game's invented events as real</li>
+<li>Use the Game for any unlawful purpose</li>
+</ul>
+
+<h2>4. The Game is fiction</h2>
+<p>LEADER is a work of fiction and a political simulation made for entertainment. All parties, alliances, symbols, flags, logos, persons, maps, regions, constituencies, locations, questions, choices, actions, events, votes, seats and results are invented, even where they feel close to the real world. Any resemblance to a real party, person, place or event is coincidental. Nothing in the Game is news, polling, a forecast, advice, or an opinion about any real party, leader, community, religion, region or ideology. See our <a href='/p/privacy.html'>Privacy Policy</a> for the full list.</p>
+
+<h2>5. Ownership</h2>
+<p>The Game, including its code, artwork, characters, text, questions, sounds and music, belongs to Blacktree Soft or its licensors and is protected by copyright and other laws. Third-party components, such as Google ML Kit (used for translation and face detection), remain under their own licences (see the credits in the Game). You get no ownership rights, only the licence in section 2.</p>
+
+<h2>6. Your data and privacy</h2>
+<p>The Game collects no personal data and has no account or server of its own. It shows optional rewarded video ads through Google AdMob, only when you choose to watch one, and uses the internet to load those ads and to download a language pack when you choose a language other than English. Your progress stays on your device. If you choose a photo for your cartoon, it is analysed on the phone only and is not saved or uploaded. Details are in our <a href='/p/privacy.html'>Privacy Policy</a>.</p>
+
+<h2>7. Price, purchases and updates</h2>
+<p>Any price shown on Google Play, and any refund, is handled by Google Play under its own terms and policies. We may release updates to fix problems, improve the Game or keep it working on newer devices. We may change, suspend or stop the Game or any feature at any time, but we will try to avoid doing so without good reason.</p>
+
+<h2>8. Translations, availability and no guarantee</h2>
+<p>Translations into languages other than English are made by machine on your phone and can be imperfect or wrong. The English text is the original. Translations are offered for convenience only.</p>
+<p>We work to make the Game enjoyable and reliable, but it is provided "as is" and "as available". We do not promise that it will be free of errors, interruptions or loss of saved progress (for example if you uninstall the Game or clear its data, your progress is deleted).</p>
+
+<h2>9. Limit of liability</h2>
+<p>To the fullest extent the law allows, we are not liable for indirect, incidental or consequential loss, or for loss of data, arising from your use of the Game. Nothing in these terms limits liability that cannot be limited by law, including liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot be excluded.</p>
+
+<h2>10. Consumers in the EEA and UK</h2>
+<p>If you are a consumer in the European Economic Area or the United Kingdom, these terms do not take away any mandatory consumer rights you have under the law of the country where you live, including rights about digital content that is not as described or does not work properly.</p>
+
+<h2>11. Ending these terms</h2>
+<p>You may stop at any time by uninstalling the Game. We may end your licence if you seriously or repeatedly break these terms. Sections that by their nature should continue (such as ownership and liability) continue after the licence ends.</p>
+
+<h2>12. Changes to these terms</h2>
+<p>We may update these terms, for example when the Game changes or the law changes. The version number and date at the top will change, and the new terms apply from the date shown. If you keep using the Game after that date, you accept the updated terms.</p>
+
+<h2>13. Governing law</h2>
+<p>These terms are governed by the law of the country in which Blacktree Soft is established, without limiting any mandatory consumer rights you have under the law where you live.</p>
+
+<h2>14. Contact</h2>
+<p>Developer: Blacktree Soft. For any question about these terms write to <a href='mailto:blacktreesoft@protonmail.com'>blacktreesoft@protonmail.com</a>.</p>
+</div></div></div>
+<div class='lp' data-path='/p/contact.html' style='display:none'><div class='pagehead' style='--bg:url(https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/bg_press.webp)'><h1 class='gold' data-text='Contact'>Contact</h1><p>We read every message.</p></div>
+<div class='wrap'><div class='paper dl'>
+<h2>Say hello</h2><p>Questions, feedback, or a privacy request? Write to us:</p>
+<p class='bigmail'><a href='mailto:blacktreesoft@protonmail.com'>blacktreesoft@protonmail.com</a></p>
+<div class='share'><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/ballot_box.webp' alt='' width='110'/><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/player_male_formal_cheer.webp' alt='' width='80'/><img src='https://cdn.jsdelivr.net/gh/leader-app/leader-app.github.io@main/img/player_female_kurta_cheer.webp' alt='' width='80'/></div>
+</div></div></div>
+
+</b:if>
+<b:section class='main' id='main' maxwidgets='1' showaddelement='yes'>
+<b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+<b:widget-settings>
+<b:widget-setting name='showDateHeader'>false</b:widget-setting>
+<b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+<b:widget-setting name='showShareButtons'>false</b:widget-setting>
+<b:widget-setting name='showCommentLink'>false</b:widget-setting>
+<b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+<b:widget-setting name='showAuthor'>false</b:widget-setting>
+<b:widget-setting name='style.linkcolor'>#ffcb2e</b:widget-setting>
+<b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+<b:widget-setting name='style.bgcolor'>#140f2e</b:widget-setting>
+<b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+<b:widget-setting name='style.layout'>1x1</b:widget-setting>
+<b:widget-setting name='showLabels'>false</b:widget-setting>
+<b:widget-setting name='showLocation'>false</b:widget-setting>
+<b:widget-setting name='showTimestamp'>false</b:widget-setting>
+<b:widget-setting name='postsPerAd'>1</b:widget-setting>
+<b:widget-setting name='showBacklinks'>false</b:widget-setting>
+<b:widget-setting name='style.bordercolor'>#140f2e</b:widget-setting>
+<b:widget-setting name='showInlineAds'>false</b:widget-setting>
+<b:widget-setting name='showReactions'>false</b:widget-setting>
+</b:widget-settings>
+<b:includable id='main' var='top'>
+<b:if cond='data:blog.url != data:blog.homepageUrl and data:blog.pageType != &quot;static_page&quot;'>
 <div class='wrap'><div class='paper'>
 <b:loop values='data:posts' var='post'>
 <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
@@ -253,6 +399,7 @@ body{margin:0}
 //<![CDATA[
 (function(){
 var path=location.pathname.replace(/\/index\.html$/,'/');
+document.querySelectorAll('.lp').forEach(function(b){if(b.getAttribute('data-path')===path){b.style.display='block'}});
 document.querySelectorAll('.bar nav a').forEach(function(a){if(a.pathname===path){a.classList.add('on')}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.rv,.stats').forEach(function(n){io.observe(n)});
