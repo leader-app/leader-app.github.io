@@ -157,8 +157,29 @@ def build(site: Path, out: Path, base: str):
 </head>
 <body>
 {nav}
-<b:section class='main' id='main' showaddelement='no'>
+<b:section class='main' id='main' maxwidgets='1' showaddelement='yes'>
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+<b:widget-settings>
+<b:widget-setting name='showDateHeader'>false</b:widget-setting>
+<b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+<b:widget-setting name='showShareButtons'>false</b:widget-setting>
+<b:widget-setting name='showCommentLink'>false</b:widget-setting>
+<b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+<b:widget-setting name='showAuthor'>false</b:widget-setting>
+<b:widget-setting name='style.linkcolor'>#ffcb2e</b:widget-setting>
+<b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+<b:widget-setting name='style.bgcolor'>#140f2e</b:widget-setting>
+<b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+<b:widget-setting name='style.layout'>1x1</b:widget-setting>
+<b:widget-setting name='showLabels'>false</b:widget-setting>
+<b:widget-setting name='showLocation'>false</b:widget-setting>
+<b:widget-setting name='showTimestamp'>false</b:widget-setting>
+<b:widget-setting name='postsPerAd'>1</b:widget-setting>
+<b:widget-setting name='showBacklinks'>false</b:widget-setting>
+<b:widget-setting name='style.bordercolor'>#140f2e</b:widget-setting>
+<b:widget-setting name='showInlineAds'>false</b:widget-setting>
+<b:widget-setting name='showReactions'>false</b:widget-setting>
+</b:widget-settings>
 <b:includable id='main' var='top'>
 <b:if cond='data:blog.pageType == &quot;static_page&quot;'>
 <b:loop values='data:posts' var='post'><data:post.body/></b:loop>
